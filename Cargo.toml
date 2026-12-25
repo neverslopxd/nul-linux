@@ -1,7 +1,0 @@
-[package]
-name = "nul-pkg"
-version = "0.1.0"
-edition = "2024"
-
-[dependencies]
-tar = "0.4.47"
