@@ -1,0 +1,20 @@
+#!/bin/sh
+set -e
+
+TARGET="$1"
+
+if [ -z "$TARGET" ]; then
+	printf "error: path not set\n" >&2
+	exit 1
+fi
+
+mkdir -p "$TARGET/bin" "$TARGET/sbin" "$TARGET/usr/bin" \
+         "$TARGET/etc/nulpkg/pkgbuilds" "$TARGET/var/db/nul-pkg"
+
+cat << "EOF" > "$TARGET/etc/os-release"
+NAME="Nul Linux"
+ID=nul
+EOF
+
+mkdir -p "$TARGET/proc" "$TARGET/sys" "$TARGET/dev" "$TARGET/tmp"
+chmod 1777 "$TARGET/tmp"
