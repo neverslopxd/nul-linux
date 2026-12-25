@@ -1,2 +1,11 @@
-# nul-linux
-first rolling release of nul linux (x86_64). minimalist kiss distro made from scratch. no systemd, no bloat.  ### sha256 ed389f62818fa370dfb2bd594ddfcfb56d23c4856bb1fd7bf0b97f7e5026d127  nul-linux-rolling-x86_64.iso  ### test in qemu qemu-system-x86_64 -cdrom nul-linux-rolling-x86_64.iso -m 1G -enable-kvm
+# nul linux
+
+minimalist kiss linux distro for x86_64 (rolling release).
+made from scratch by neverslop.
+
+* **init:** busybox init + simple posix sh scripts
+* **base:** musl + busybox
+* **pkg manager:** `nul-pkg` (written in rust)
+* **strap:** `nul-strap` (written in posix sh)
+
+download iso in [releases](../../releases) or read wiki on website.
